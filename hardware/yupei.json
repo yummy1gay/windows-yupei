@@ -1,0 +1,65 @@
+{
+  "cpus": [
+    {
+      "uid": 0,
+      "mpidr": 0,
+      "freq_domain": 0,
+      "gicr": 387448832
+    },
+    {
+      "uid": 1,
+      "mpidr": 256,
+      "freq_domain": 0,
+      "gicr": 387710976
+    },
+    {
+      "uid": 2,
+      "mpidr": 512,
+      "freq_domain": 3,
+      "gicr": 387973120
+    },
+    {
+      "uid": 3,
+      "mpidr": 768,
+      "freq_domain": 3,
+      "gicr": 388235264
+    },
+    {
+      "uid": 4,
+      "mpidr": 1024,
+      "freq_domain": 3,
+      "gicr": 388497408
+    },
+    {
+      "uid": 5,
+      "mpidr": 1280,
+      "freq_domain": 1,
+      "gicr": 388759552
+    },
+    {
+      "uid": 6,
+      "mpidr": 1536,
+      "freq_domain": 1,
+      "gicr": 389021696
+    },
+    {
+      "uid": 7,
+      "mpidr": 1792,
+      "freq_domain": 2,
+      "gicr": 389283840
+    }
+  ],
+  "gicd": 386924544,
+  "timer_gsi": [
+    29,
+    30,
+    27,
+    28
+  ],
+  "timer_flags": [
+    6,
+    6,
+    6,
+    6
+  ]
+}

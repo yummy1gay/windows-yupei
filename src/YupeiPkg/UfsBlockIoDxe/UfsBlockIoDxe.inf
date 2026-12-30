@@ -1,0 +1,33 @@
+[Defines]
+  INF_VERSION = 0x00010005
+  BASE_NAME = UfsBlockIoDxe
+  FILE_GUID = 45BB178B-6ED8-4F07-87CA-D4ED2DBF19D1
+  MODULE_TYPE = DXE_DRIVER
+  VERSION_STRING = 0.1
+  ENTRY_POINT = UfsBlockIoEntry
+[Sources]
+  UfsBlockIoDxe.c
+  UfsEfiCompat.h
+[Packages]
+  MdePkg/MdePkg.dec
+  MdeModulePkg/MdeModulePkg.dec
+[LibraryClasses]
+  UefiDriverEntryPoint
+  UefiBootServicesTableLib
+  UefiRuntimeServicesTableLib
+  BaseLib
+  BaseMemoryLib
+  CacheMaintenanceLib
+  IoLib
+  TimerLib
+[Protocols]
+  gEfiBlockIoProtocolGuid
+  gEfiDevicePathProtocolGuid
+  gEfiPartitionInfoProtocolGuid
+  gEfiCpuArchProtocolGuid
+[Guids]
+  gEfiEndOfDxeEventGroupGuid
+[Depex]
+  gEfiCpuArchProtocolGuid
+[BuildOptions]
+  *_CLANGPDB_AARCH64_CC_FLAGS = -Wno-unused-function

@@ -1,0 +1,16 @@
+[Defines]
+  INF_VERSION = 0x00010005
+  BASE_NAME = YupeiBootClock
+  FILE_GUID = 673395BD-C67F-41A1-B710-0D74DD2ADC93
+  MODULE_TYPE = BASE
+  VERSION_STRING = 1.0
+  LIBRARY_CLASS = RealTimeClockLib
+[Sources]
+  Clock.c
+[Packages]
+  MdePkg/MdePkg.dec
+  MdeModulePkg/MdeModulePkg.dec
+  EmbeddedPkg/EmbeddedPkg.dec
+[LibraryClasses]
+  TimerLib
+  TimeBaseLib

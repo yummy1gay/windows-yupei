@@ -1,0 +1,16 @@
+# SPDX-License-Identifier: BSD-2-Clause-Patent
+[Defines]
+  INF_VERSION = 0x00010005
+  BASE_NAME = YupeiAmuPatches
+  FILE_GUID = 366790EA-8E08-43F8-97A6-29207DD7C016
+  MODULE_TYPE = DXE_DRIVER
+  VERSION_STRING = 0.1
+  LIBRARY_CLASS = ErrataPatchesLib|DXE_DRIVER
+[Sources]
+  Amu.c
+[Packages]
+  MdePkg/MdePkg.dec
+  SiliciumPkg/SiliciumPkg.dec
+[LibraryClasses]
+  DebugLib
+  CacheMaintenanceLib

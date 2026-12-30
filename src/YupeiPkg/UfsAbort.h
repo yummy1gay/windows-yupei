@@ -1,0 +1,3 @@
+// SPDX-License-Identifier: MIT
+// Signal only when abandoning the internal UFS boot path, before cold reset.
+STATIC EFI_GUID YupeiUfsAbortGuid={0x8034b0d1,0x740b,0x4a61,{0xbc,0xaf,0x7f,0x5d,0x2b,0xc0,0x4e,0x4a}};

@@ -1,0 +1,13 @@
+[Defines]
+  INF_VERSION = 0x00010005
+  BASE_NAME = YupeiMemoryMap
+  FILE_GUID = 5046E45A-74FF-443F-BF7C-32B07F3635D6
+  MODULE_TYPE = BASE
+  VERSION_STRING = 1.0
+  LIBRARY_CLASS = MemoryMapLib
+[Sources]
+  MemoryMap.c
+[Packages]
+  ArmPkg/ArmPkg.dec
+  MdePkg/MdePkg.dec
+  SiliciumPkg/SiliciumPkg.dec

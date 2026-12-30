@@ -1,0 +1,36 @@
+; SPDX-License-Identifier: MIT
+[Version]
+Signature="$WINDOWS NT$"
+Class=SCSIAdapter
+ClassGuid={4d36e97b-e325-11ce-bfc1-08002be10318}
+Provider=%Provider%
+DriverVer=12/18/2026,0.1.0.1
+CatalogFile=yupei_ufs_storage.cat
+PnpLockdown=1
+[DestinationDirs]
+CopyDriver=13
+[SourceDisksNames]
+1=%Media%,,,
+[SourceDisksFiles]
+yupei_ufs_storage.sys=1
+[Manufacturer]
+%Provider%=Yupei,NTarm64.10.0...26100
+[Yupei.NTarm64.10.0...26100]
+%Description%=Install,ACPI\YUPD0014
+[Install.NT]
+CopyFiles=CopyDriver
+[CopyDriver]
+yupei_ufs_storage.sys,,,0x00000100
+[Install.NT.Services]
+AddService=yupei_ufs_storage,0x00000002,Service
+[Service]
+DisplayName=%Description%
+ServiceType=1
+StartType=0
+ErrorControl=1
+ServiceBinary=%13%\yupei_ufs_storage.sys
+LoadOrderGroup=SCSI Miniport
+[Strings]
+Provider="Yupei"
+Media="Yupei ARM64 development package"
+Description="Xiaomi Pad 8 UFS Storport read-only (experimental)"
